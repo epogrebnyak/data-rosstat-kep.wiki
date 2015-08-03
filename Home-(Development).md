@@ -1,6 +1,8 @@
 TARGET
 ------
-- [03.08.2015] "NY Fed" style charts - in PDF + xls. 
+- [03.08.2015] "NY Fed" style charts... in PDF? + xls? + ggplot/matlibplot? 
+- [03.08.2015] API to generate xls(x)/csv from database ( [list of vars], start=None, end=None ) - based on query 
+- [03.08.2015] No-worse output than other samples (1,2)
 
 TODO
 ----
