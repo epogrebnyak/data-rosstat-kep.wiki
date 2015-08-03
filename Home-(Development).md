@@ -1,3 +1,7 @@
+TARGET
+------
+- [03.08.2015] "NY Fed" style charts - in PDF + xls. 
+
 TODO
 ----
 - [03.08.2015] Full cycle test (doc -> compare with reference Excel file data)
@@ -15,6 +19,7 @@ MAYBE
 
 NOT TODO
 --------
+
 
 DONE
 ----
