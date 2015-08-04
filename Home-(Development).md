@@ -25,7 +25,6 @@ MAYBE
 -----
 - [03.08.2015] API to retirieve data from database
 - [03.08.2015] 'SEP' prefix
-- [04.08.2015] Writeback to xls
 
 NOT TODO
 --------
@@ -36,3 +35,4 @@ DONE
 ----
 - [03.08.2015] [04.08.2015] Put .py in src folder
 - [03.08.2015] [04.08.2015] Clean double whitespace in cells (test separately)
+
