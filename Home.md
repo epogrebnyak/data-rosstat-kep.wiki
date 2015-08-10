@@ -28,7 +28,10 @@ userd-defined specification, stored in yaml-readable file.
 
 Not todo: 
 - FRED/quandl style API https://research.stlouisfed.org/fred2/data/CPIAUCSL.txt
-- Sources other than STEI
+- Data from sources other than Rosstat STEI
+- NY Fed style charts... in PDF
+- API to generate xls(x)/csv from database:
+  ```vars=[list of vars], start=[date], end=[date], freq = "aqm", description_sheet = True, ```
 
 ## Workflow: 
 ```
